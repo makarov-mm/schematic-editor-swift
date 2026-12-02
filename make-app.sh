@@ -4,6 +4,7 @@
 # com.apple.linkd / Process Instance Registry console noise and puts a real
 # icon into the Dock. Run from the package root:  ./make-app.sh
 set -e
+cd "$(dirname "$0")"
 
 swift build -c release
 
